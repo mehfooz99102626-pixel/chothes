@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: clothes-store
+    env: docker
+    plan: free
+    autoDeploy: true
